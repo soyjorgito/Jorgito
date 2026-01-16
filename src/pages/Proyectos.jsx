@@ -5,7 +5,7 @@ import "../styles/proyectos.css"
 const Proyectos = () => {
   return (
     <section className="proyectos">
-      <h1 className="gravitas-one-regular">Proyectos Recientes</h1>
+      <h1 className="gravitas-one-regular">Proyecto Reciente</h1>
 
       <a
         href="https://ndbrestoration.com/"

@@ -6,6 +6,7 @@
 .proyectos h1 {
   margin-bottom: 3rem;
   letter-spacing: 2px;
+  font-weight: 600;
 }
 
 .proyecto-card {
@@ -21,9 +22,9 @@
 }
 
 .proyecto-card:hover {
-  transform: translateY(-8px) scale(1.05); /* Combina hover y zoom */
+  transform: translateY(-8px) scale(1.05);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-  animation-play-state: paused; /* Detiene flotación mientras se hace hover */
+  animation-play-state: paused;
 }
 
 .proyecto-imagen img {
@@ -63,6 +64,17 @@
 
 
 @media (max-width: 768px) {
+  .proyecto-card {
+    width: 80%;
+    margin: 1rem 0;
+  }
+
+  .proyectos {
+    padding: 2rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
   .proyecto-card {
     width: 90%;
     margin: 1rem 0;

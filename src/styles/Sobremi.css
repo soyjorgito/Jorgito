@@ -40,7 +40,6 @@
   padding: 1.5rem 0.5rem;
   border-radius: 12px;
   text-align: center;
-  /* transition: transform 0.3s ease, box-shadow 0.3s ease; */
   animation: floatUpDown 3s ease-in-out infinite;
 }
 
@@ -57,8 +56,9 @@
 }
 
 .habilidad:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 10px 25px rgba(0, 216, 255, 0.25);
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  animation-play-state: paused;
 }
 
 @keyframes floatUpDown {
